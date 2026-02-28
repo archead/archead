@@ -5,6 +5,9 @@
 
 [![FanControl.Installer](https://img.shields.io/badge/FanControl.Installer-000000?style=for-the-badge&logo=deepcool&logoColor=white)](https://github.com/archead/FanControl.installer)
 [![smol](https://img.shields.io/badge/smol-000000?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://github.com/archead/smol)
+[![fott](https://img.shields.io/badge/fott-000000?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://github.com/archead/fott)
+
+
 
 
 # Photo Gallery
