@@ -1,4 +1,4 @@
-### Current Project: 
+### Current Project
 [![smol](https://img.shields.io/badge/Modern_Vulkan_Renderer-000000?style=for-the-badge&logo=vulkan&logoColor=white&logoSize=auto)](https://github.com/archead/modern-vulkan-renderer)
 ### Popular Projects
 [![Static Badge](https://img.shields.io/badge/Grass_gl-green?style=for-the-badge&logo=opengl&logoColor=white&logoSize=auto&color=black)](https://github.com/archead/GrassGL)
